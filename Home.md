@@ -14,3 +14,10 @@ Possible to use python in AWS Lambda for webhook
 
 If lambda is used, need to ping from cloudwatch to keep warm for CRC
 
+To make work you need an Amazon API Gateway such as https://eu-west-1.console.aws.amazon.com/apigateway/home?region=eu-west-1#/apis/v37ycnbe61/resources/4per8xany3
+
+This can trigger a Lambda such as https://eu-west-1.console.aws.amazon.com/lambda/home?region=eu-west-1#/functions/twitterAccountActivity?tab=configure
+
+Can keep Lambda warm by triggering using cloudwatch https://eu-west-1.console.aws.amazon.com/cloudwatch/home?region=eu-west-1#rules:name=twitterActivity
+
+
